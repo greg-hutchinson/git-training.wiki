@@ -1,0 +1,1 @@
+This assumes that you have finished the [Getting Started](http://github.com/greg-hutchinson/git-training/wiki/gettingstarted) section
