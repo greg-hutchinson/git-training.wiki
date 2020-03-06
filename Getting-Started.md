@@ -5,8 +5,8 @@ This scenario will give you an idea of how the local repository can look in diff
 - Do the above step again, however this time clone the repository to \git-play\Reanne.
 
 Confirm that the directory structure now looks like this:
-- git-play\Ally\playground
-- git-play\Reanne\playground
+- git-play\ally\playground
+- git-play\reanne\playground
 
 If all this is good, where are ready to proceed to the next step.
 
