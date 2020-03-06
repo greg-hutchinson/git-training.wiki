@@ -1,1 +1,10 @@
-This assumes that you have finished the [Getting Started](http://github.com/greg-hutchinson/git-training/wiki/gettingstarted) section
+This assumes that you have finished the [Getting Started](https://github.com/greg-hutchinson/git-training/wiki/Getting-Started) section. This assumes that you are now using gitkraken as your git client.
+
+Open each repository in its own tab within gitkraken. Since the repositories are named differently it will be easy to distinguish between whose changes are whose.
+
+## Scenario 1 - Ally starts to work.
+- Go into the subdirectory **users\ally** and using your favourite editor add the file a.txt. Put one line of text in this file. 
+   - Save the file.
+   - Using Gitkraken, stage and commit the change. Do not forget to put a commit message in.
+- You should now see a new **change set** (node) created in gitKraken that represents this addition. Now switch to the **reanne** tab within gitkraken. Notice that you do not see this node yet. (Since the changes are only local on **ally**'s machine.)
+- Switch back to the other tab and click on the push button. This will push the changes to the remote machine. If you now switch back to **reanne** you will still not see this new node. (Note: There is a setting in Gitkraken that will automatically fast-forward you the most current **change-set**. So, you might see the node) If you don't see the node, you can always do a pull and this will pull down the new changes. You will have to check-out to the latest node to get the latest state.
