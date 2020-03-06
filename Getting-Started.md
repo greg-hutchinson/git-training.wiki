@@ -8,5 +8,6 @@ Confirm that the directory structure now looks like this:
 - users\ally
 - users\reanne
 
+Now if we add/delete/change a file within the subdirectory **ally**, this will simulate as if **ally** was making changes on her own computer. Likewise, if we add/delete/change a file within the subdirectory **reanne**, this will simulate as if **reanne** was making changes on her own computer. 
 If all this is good, where are ready to proceed to the next step.
 
