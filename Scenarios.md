@@ -35,3 +35,12 @@ The steps in this scenario are going to be very similar, however, both people ar
     - Push the changes immediately
 - Now switch back to Ally and try and pull the changes
     - Now attempt to do a merge. It should give you an error. You now need to know how to resolve the conflicts.
+
+
+## Scenario 4 - Need to go back to a previous point in time and apply a fix
+- As Ally, reset your local branch to any previous commit node.  
+- Make changes as Ally (modify ally.txt)
+- Commit the changes
+- Now what?
+    - You would now deploy from this state (start a build)
+    - Don't forget to merge this change in with the origin/master
