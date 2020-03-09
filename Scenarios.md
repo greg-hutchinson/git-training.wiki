@@ -10,7 +10,7 @@ Open each repository in its own tab within gitkraken. Since the repositories are
 - Switch back to the other tab and click on the push button. This will push the changes to the remote machine. If you now switch back to **reanne** you will still not see this new node. (Note: There is a setting in Gitkraken that will automatically fast-forward you the most current **change-set**. So, you might see the node) If you don't see the node, you can always do a pull and this will pull down the new changes. You will have to check-out to the latest node to get the latest state.
 
 
-## Scenario 2 - Both people work on seperate files
+## Scenario 2 - Both people work on separate files
 - Make changes as Ally (Create ally.txt)
     - Commit the changes
     - DONT push the changes yet
@@ -22,4 +22,16 @@ Open each repository in its own tab within gitkraken. Since the repositories are
     - What happens? You should receive an error stating that a remote repository
     can not contain two heads
     - Ally must now pull the changes (if Gitkraken has not already done so) and merge her changes. Depending on the Gitkraken settings it may automagically do this as well.
-    
+
+## Scenario 3 - Both people work on the same file
+The steps in this scenario are going to be very similar, however, both people are going to be working on the same file.
+
+- Make changes as Ally (modify ally.txt)
+    - Commit the changes
+    - DONT push the changes yet
+
+- Make changes as Reanne (modify ally.txt)
+    - Commit the changes
+    - Push the changes immediately
+- Now switch back to Ally and try and pull the changes
+    - Now attempt to do a merge. It should give you an error. You now need to know how to resolve the conflicts.
