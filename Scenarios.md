@@ -26,11 +26,11 @@ Open each repository in its own tab within gitkraken. Since the repositories are
 ## Scenario 3 - Both people work on the same file
 The steps in this scenario are going to be very similar, however, both people are going to be working on the same file.
 
-- Make changes as Ally (modify ally.txt)
+- Make changes as Ally (modify ally.txt line 1)
     - Commit the changes
     - DONT push the changes yet
 
-- Make changes as Reanne (modify ally.txt)
+- Make changes as Reanne (modify ally.txt line 1)
     - Commit the changes
     - Push the changes immediately
 - Now switch back to Ally and try and pull the changes
