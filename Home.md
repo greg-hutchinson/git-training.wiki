@@ -4,4 +4,4 @@ This wiki documents some instructions to the git-training gitpitch decks that ou
 
 [Getting Started](https://github.com/greg-hutchinson/git-training/wiki/Getting-Started)
 
-
+https://github.com/farmcreditca/ad-management/blob/master/doc/cloneRepo.png.  
