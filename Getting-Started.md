@@ -1,5 +1,6 @@
 This scenario will give you an idea of how the local repository can look in different states even when connected to the same remote repository. We are going to assume that there are 2 people working (committing, pushing changes etc.) off of this remote repository. For the purposes of these scenarios, assume that their names are Reanne and Ally. Please Follow the instructions below.
-- Create a repository in Github - Call it playground (When creating this Repo, make sure to check the check-box labeled - Initialize this repository with a README 
+- Create a repository in Github - Call it playground
+   - When creating this Repo, make sure to check the check-box labeled - Initialize this repository with a README
 - On your local computer create a parent directory anywhere called **users**. Not root of course.
 - Clone this repository using the command line or your favourite git client (Ex: Gitkraken). However, clone this onto your local drive under \users\. This should add a subdirectory under **users** called **playground**. Rename this subdirectory to **ally**. 
 - Now duplicate this whole subdirectory and rename it to **reanne**. 
