@@ -9,4 +9,4 @@
 
 5) Now follow the instructions for setting up Gitkraken. You will also need to clone the repository from
 https://github.com/farmcreditca/ad-management. If everything has been set-up correctly, cloning a repo is accomplished by selecting File->Clone from the Gitkraken menu bar and then from the following dialog.
-![Clone Repo](/images/clone-repo.png)
+![Clone Repo](https://raw.githubusercontent.com/wiki/greg-hutchinson/git-training/images/clone-repo.png)
