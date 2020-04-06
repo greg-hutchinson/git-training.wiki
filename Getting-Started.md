@@ -12,3 +12,4 @@ Confirm that the directory structure now looks like this:
 Both subdirectories should have the file README.MD in it. If all this is good, where are ready to proceed to the next step.
 
 
+Now move on to the individual [Scenarios](https://github.com/greg-hutchinson/git-training/wiki/Scenarios)
