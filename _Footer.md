@@ -1,1 +1,1 @@
-After finishing move on to [Scenarios](https://github.com/greg-hutchinson/git-training/wiki/Scenarios)
+Copyright 2020
