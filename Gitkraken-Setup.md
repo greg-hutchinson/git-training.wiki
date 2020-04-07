@@ -4,6 +4,7 @@
 
 1. You must also email the service desk with the following email. Please fill in your computer number.
  **I would like to have a Gitkraken Pro license and would like to have Gitkraken installed on my computer .** **My computer number is:** ***????***
+
 Once you have received confirmation that you are licensed, proceed to running Gitkraken.
 
 1. You should be able to now start Gitkraken. Once you have it started you can test that everything is set-up correctly by cloning the ad-management repository. Cloning a repo is accomplished by selecting File->Clone from the Gitkraken menu bar and then from the following dialog.
