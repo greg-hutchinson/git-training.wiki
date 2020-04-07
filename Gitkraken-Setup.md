@@ -4,7 +4,7 @@
 2) Once you have done this, please send an email to Sneha.kumari@fcc.ca with your userid (Not email address). Sneha, once you have the complete list, please send all the userid's to Adam.Ramadam@fcc.ca ask him to add everyone to the ad-management repo.
 
 3) You must also email the service desk with the following email. Please fill in your computer number.
-**I would like to have a Gitkraken Pro license and would like to have Gitkraken installed on my computer. My computer number is: ???? **
+**I would like to have a Gitkraken Pro license and would like to have Gitkraken installed on my computer .** **My computer number is:** ***????***
 
 Once you have received confirmation that you are licensed, proceed to install Gitkraken.
 
