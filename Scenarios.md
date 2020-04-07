@@ -24,7 +24,7 @@ Open each repository in its own tab within gitkraken. Since the repositories are
     - Ally must now pull the changes (if Gitkraken has not already done so) and merge her changes. Depending on the Gitkraken settings it may automagically do this as well.
 
 ## Scenario 3 - Both people work on the same file
-Please watch the video at [Merge Conflicts with gitKraken](https://www.gitkraken.com/resources/learn-git?utm_campaign=Learn%20Git%20with%20GitKraken&utm_medium=email&_hsenc=p2ANqtz-_jQlMgSlt4PzgS6TLI-L3qVPoM2AvmO5LHQPuc2CoJuk1bMHSsHJ9nQpS11olNrAc4ilYMsrou6C5boW4AxAAA8iftUQ_07BNSazu-WIDirbWjWio&_hsmi=85893000&utm_source=hs_email&utm_content=85734388&hsCtaTracking=b5b92b82-1424-485a-b74d-ec5e043c6425%7C99d00f4c-8345-4ca6-b990-0b3cc79bd080#advanced)
+Please watch the video at [Merge Conflicts with gitKraken](https://www.youtube.com/watch?v=MzpW-k66XE8&feature=youtu.be)
 
 The steps in this scenario are going to be very similar to the previous one, however, both people are going to be working on the same file.
 
@@ -40,7 +40,7 @@ The steps in this scenario are going to be very similar to the previous one, how
 
 
 ## Scenario 4 - Need to go back to a previous point in time and apply a fix
-This scenario demonstrates the need once in a while to go back to a particular point in time. Make some changes and then merge those changes into the master branch. This would be valid if you have code that has been deployed to a production environment, however, the 
+Assume that you have code that has been deployed and running in a production environment. Your team has continued to develop on new features that are not yet ready to be deployed. If a bug is now found in production, this is how you would fix it without deploying the new features. You will go back to that point in time (an earlier changeset), apply the fix for the bug and redeploy this new state. You will then merge this new changeset into the current branch so that this fix is also not lost. Please perform the below steps to illustrate this scenario.
 - As Ally, reset your local branch to any previous commit node.  (Right mouse click on the node - > Reset Master to this commit -> Hard - discard all changes)
 - Make changes as Ally (modify ally.txt)
 - Commit the changes - You should now notice that there is a new node off of the node that you selected.
