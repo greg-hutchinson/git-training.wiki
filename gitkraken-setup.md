@@ -1,12 +1,14 @@
 # Github account
-1) Please make sure that you register for a github account if you don't already have one. This can be done at github.com. Use your email address including the fully qualified Fcc domain (i.e. greg.hutchinson@fcc-fac.ca). There will be additional instructions for creating authorization/authentication apps.
+1) Please make sure that you register for a github account if you don't already have one. This can be done at github.com. Use your email address including the fully qualified Fcc domain (i.e. greg.hutchinson@fcc-fac.ca). Please take note of your userid, this will be required for later. There will be additional instructions for creating authorization/authentication apps.
 
-2) Once everyone has done this, please send one email to Adam.Ramadam@fcc.ca giving him all the userid's (Not email addresses) of everyone that has registered and ask him to add everyone to the ad-management repo.
+2) Once you have done this, please send an email to Sneha.kumari@fcc.ca with your userid (Not email address). Sneha, once you have the complete list, please send all the userid's to Adam.Ramadam@fcc.ca ask him to add everyone to the ad-management repo.
 
-3) Now have everyone on the list email the service desk and ask to have Gitkraken Pro license ordered for you. Once you have received confirmation that you are licensed, proceed to install Gitkraken.
+3) You must also email the service desk with the following email. Please fill in your computer number.
+***I would like to have a Gitkraken Pro license and would like to have Gitkraken installed on my computer. My computer number is: ???? ***
 
-4) At https://www.gitkraken.com/ there are instructions on how to download and install Gitkraken. I don't think that you need admin rights to install this on your computer. If it doesn't work, you will have to email the service desk to get this installed.
+Once you have received confirmation that you are licensed, proceed to install Gitkraken.
 
-5) Now follow the instructions for setting up Gitkraken. You will also need to clone the repository from
-https://github.com/farmcreditca/ad-management. If everything has been set-up correctly, cloning a repo is accomplished by selecting File->Clone from the Gitkraken menu bar and then from the following dialog.
+5) You should be able to now start Gitkraken. Once you have it started you can test that everything is set-up correctly by cloning the ad-management repository. Cloning a repo is accomplished by selecting File->Clone from the Gitkraken menu bar and then from the following dialog.
 ![Clone Repo](images/clone-repo.png)
+
+If you have any problems, contact myself (Greg.hutchinson@fcc.ca)

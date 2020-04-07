@@ -40,9 +40,10 @@ The steps in this scenario are going to be very similar to the previous one, how
 
 
 ## Scenario 4 - Need to go back to a previous point in time and apply a fix
-- As Ally, reset your local branch to any previous commit node.  
+This scenario demonstrates the need once in a while to go back to a particular point in time. Make some changes and then merge those changes into the master branch. This would be valid if you have code that has been deployed to a production environment, however, the 
+- As Ally, reset your local branch to any previous commit node.  (Right mouse click on the node - > Reset Master to this commit -> Hard - discard all changes)
 - Make changes as Ally (modify ally.txt)
-- Commit the changes
+- Commit the changes - You should now notice that there is a new node off of the node that you selected.
 - Now what?
     - You would now deploy from this state (start a build)
     - Don't forget to merge this change in with the origin/master
