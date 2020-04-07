@@ -13,7 +13,7 @@ Open each repository in its own tab within gitkraken. Since the repositories are
 ## Scenario 2 - Both people work on separate files
 - Make changes as Ally (Create ally.txt)
     - Commit the changes
-    - DONT push the changes yet
+    - DON'T push the changes yet
 
 - Make changes as Reanne (Create reanne.txt)
         - Commit the changes
@@ -24,7 +24,9 @@ Open each repository in its own tab within gitkraken. Since the repositories are
     - Ally must now pull the changes (if Gitkraken has not already done so) and merge her changes. Depending on the Gitkraken settings it may automagically do this as well.
 
 ## Scenario 3 - Both people work on the same file
-The steps in this scenario are going to be very similar, however, both people are going to be working on the same file.
+Please watch the video at [Merge Conflicts with gitKraken](https://www.gitkraken.com/resources/learn-git?utm_campaign=Learn%20Git%20with%20GitKraken&utm_medium=email&_hsenc=p2ANqtz-_jQlMgSlt4PzgS6TLI-L3qVPoM2AvmO5LHQPuc2CoJuk1bMHSsHJ9nQpS11olNrAc4ilYMsrou6C5boW4AxAAA8iftUQ_07BNSazu-WIDirbWjWio&_hsmi=85893000&utm_source=hs_email&utm_content=85734388&hsCtaTracking=b5b92b82-1424-485a-b74d-ec5e043c6425%7C99d00f4c-8345-4ca6-b990-0b3cc79bd080#advanced)
+
+The steps in this scenario are going to be very similar to the previous one, however, both people are going to be working on the same file.
 
 - Make changes as Ally (modify ally.txt line 1 and line 3)
     - Commit the changes
@@ -34,7 +36,7 @@ The steps in this scenario are going to be very similar, however, both people ar
     - Commit the changes
     - Push the changes immediately
 - Now switch back to Ally and try and pull the changes
-    - Now attempt to do a merge. It should give you an error. You now need to know how to resolve the conflicts.
+    - Now attempt to do a merge. It should give you an error. You should be able to resolve the merge conflict now by following the instructions in the video.
 
 
 ## Scenario 4 - Need to go back to a previous point in time and apply a fix
