@@ -45,5 +45,5 @@ Assume that you have code that has been deployed and running in a production env
 - Make changes as Ally (modify ally.txt)
 - Commit the changes - You should now notice that there is a new node off of the node that you selected.
 - Now what?
-    - You would now deploy from this state (start a build)
-    - Don't forget to merge this change in with the origin/master
+    - You would now deploy from this state (start a build). For this scenario we don't have anything to do.
+    - Now merge this change in with the origin/master.
