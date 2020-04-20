@@ -10,6 +10,7 @@ Now if we add/delete/change a file within the subdirectory **ally**, this will s
 Confirm that the directory structure now looks like this:
 - git-users\ally
 - git-users\reanne
+
 Both subdirectories should have the file README.MD in it. If all this is good, where are ready to proceed to the next step.
 
 
