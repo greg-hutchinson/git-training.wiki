@@ -3,7 +3,7 @@ This assumes that you have finished the [Getting Started](https://github.com/gre
 Open each repository in its own tab within Gitkraken. Since the repositories are named differently it will be easy to distinguish between whose changes are whose.
 
 ## Scenario 1 - Ally starts to work.
-- Go into the subdirectory **users\ally** and using your favourite editor add the file a.txt. Put one line of text in this file.
+- Go into the subdirectory **git-users\ally** and using your favourite editor add the file a.txt. Put one line of text in this file.
    - Save the file.
    - Using Gitkraken, stage and commit the change. Do not forget to put a commit message in.
 - You should now see a new **change set** (node) created in gitKraken that represents this addition. Now switch to the **reanne** tab within gitkraken. Notice that you do not see this node yet. (Since the changes are only local on **ally**'s machine.)
