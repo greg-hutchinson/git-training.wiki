@@ -1,6 +1,6 @@
-This assumes that you have finished the [Getting Started](https://github.com/greg-hutchinson/git-training/wiki/Getting-Started) section. This assumes that you are now using gitkraken as your git client.
+This assumes that you have finished the [Getting Started](https://github.com/greg-hutchinson/git-training/wiki/Getting-Started) section and that you are now using Gitkraken as your git client.
 
-Open each repository in its own tab within gitkraken. Since the repositories are named differently it will be easy to distinguish between whose changes are whose.
+Open each repository in its own tab within Gitkraken. Since the repositories are named differently it will be easy to distinguish between whose changes are whose.
 
 ## Scenario 1 - Ally starts to work.
 - Go into the subdirectory **users\ally** and using your favourite editor add the file a.txt. Put one line of text in this file.
